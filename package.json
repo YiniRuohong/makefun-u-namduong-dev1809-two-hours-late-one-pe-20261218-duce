@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-namduong-dev1809-two-hours-late-on-20261217-5p51",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes the late-excuse message for the make.fun bounty artifact.",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node selftest.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
