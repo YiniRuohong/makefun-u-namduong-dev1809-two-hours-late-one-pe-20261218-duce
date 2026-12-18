@@ -10,9 +10,6 @@ export function validateEntry(text: string): string | null {
   if (text.length < 1 || text.length > 199) {
     return "message length must be 1-199 characters";
   }
-  if (text !== text.trimEnd()) {
-    return "message must not end with whitespace";
-  }
   return null;
 }
 
@@ -24,7 +21,7 @@ function main(): void {
     throw new Error(`invalid entry: ${problem}`);
   }
 
-  // Assertion: no trailing whitespace, and length within 1-199 characters.
+  // Assertion: no trailing whitespace, and length inside 1-199 characters.
   if (sentence !== sentence.trimEnd() || sentence.length < 1 || sentence.length > 199) {
     throw new Error(
       "assertion failed: message must be 1-199 characters with no trailing whitespace",
