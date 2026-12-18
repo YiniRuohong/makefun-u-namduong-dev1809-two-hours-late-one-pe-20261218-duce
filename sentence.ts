@@ -1,4 +1,4 @@
-// The entry itself. One message, under 25 words, ASCII punctuation only.
+// The entry itself: one message to the boss, under 25 words, ASCII punctuation only.
 
-export const sentence =
-  "Boss, I set my alarm for PM instead of AM, so I am technically early for tomorrow. Can we call it initiative?";
+export const EXCUSE =
+  "Traffic was brutal: me, gridlocked in bed for two hours. Roads are clear now. Be there by ten, coffee's on me.";
